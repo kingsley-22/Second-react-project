@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+}
+.header{
+    min-height: 12vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+     background: linear-gradient(rgb(20, 20, 94),rgb(40, 20, 87));
+    justify-content: center;
+    text-align: center;
+
+    em{
+        font-size: clamp(1.2rem,4vw,2.3rem);
+        color: white;
+        text-transform: capitalize;
+        font-weight: 800;
+    }
+}
+.container{
+    width: 100%;
+    padding: 10px;
+
+    h3{
+        color: black;
+        display: inline;
+         font-family: 'Poppins',sans-serif;
+    }
+    em{
+        display: block;
+        font-weight: 700;
+        font-size: clamp(1rem,4vw,1rem);
+        color: black;
+    }
+
+    .green{
+    color: green;
+}
+.red{
+    color: red;
+}
+}
+
+h2{
+    text-align: center;
+    font-size: clamp(1.2rem,4vw,2.5rem);
+    font-family: 'Inter',sans-serif;
+    padding: 15px;
+    font-weight: 900;
+    
+}
+
+.footer{
+  background: linear-gradient(rgb(8, 8, 74),rgb(3, 5, 61));
+  height: 20vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.footer p{
+  font-weight: 900;
+  font-size: clamp(1.2rem,4vw,1.7rem);
+  color: rgb(255, 255, 255);
+}
+
+/* RESPONSIVENESS */
+
+@media (max-width:768px){
+  .footer p{
+    width: 400px;
+    text-align: center;
+  }
+}
